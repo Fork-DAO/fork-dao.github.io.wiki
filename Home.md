@@ -1,2 +1,2 @@
 Welcome to the Fork-DAO wiki
-- Logros
+- [Logros](https://github.com/Fork-DAO/fork-dao.github.io/wiki/Logros)
